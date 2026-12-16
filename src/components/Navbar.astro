@@ -1,0 +1,48 @@
+---
+---
+<div class="w-screen">
+    <div class="flex w-screen flex-row items-center justify-evenly pt-[2%] font-semibold text-xl max-sm:hidden">
+        <a href="/">Home</a>
+        <a href="/bio">Chi siamo</a>
+        <a href="/tour">Tour</a>
+        <a href="/contatti">Contatti</a>
+    </div>
+    <div id="wrapperMobile" class="lg:hidden">
+        <button id="menuBtn" class="border-2 border-gray-600 rounded-lg m-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24">
+                <path d="M0 0h24v24H0z" fill="none"/>
+                <path fill="#2e2d2d" d="M3 18v-2h18v2zm0-5v-2h18v2zm0-5V6h18v2z"/>
+            </svg>
+
+        </button>
+        <div id="navbarMobile" class="hidden">
+            <a href="/">Home</a>
+            <a href="/bio">Chi siamo</a>
+            <a href="/tour">Tour</a>
+            <a href="/contatti">Contatti</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    const btn = document.getElementById("menuBtn")!;
+    btn.addEventListener("click", () => {
+        const div = document.getElementById("navbarMobile")!;
+        const wrapper = document.getElementById("wrapperMobile")!;
+        const container = document.getElementsByClassName("container");
+        if (div.className == "hidden") {
+            div.setAttribute("class", "flex flex-col justify-evenly h-screen w-screen items-center z-1000 absolute text-xl font-semibold");
+            wrapper.setAttribute("class", "lg:hidden bg-amber-50 h-screen w-screen");
+
+            for (let element of container) {
+                element.setAttribute("class", "container hidden");
+            }
+        } else {
+            div.setAttribute("class", "hidden");
+            wrapper.setAttribute("class", "lg:hidden");
+            for (let element of container) {
+                element.setAttribute("class", "container");
+            }
+        }
+    })
+</script>
