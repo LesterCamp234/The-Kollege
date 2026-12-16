@@ -1,0 +1,36 @@
+---
+import Image from "astro/components/Image.astro";
+import KollegeRow from "../assets/bandRow.jpg";
+---
+
+<div class="w-screen">
+    <div class="flex justify-center items-center mb-8">
+        <h1 class="font-bold text-2xl mt-2">Noi siamo the Kollege</h1>
+    </div>
+
+    <div class="flex-row w-screen justify-around items-center flex">
+         <div class="ml-3">
+              <h2 class="text-xl font-semibold">OUR RICHNESS IS LIFE ★</h2>
+              <p class="text-pretty mt-1">
+                   The Kollege started in 2022 from an idea by two brothers, Alessandro (lead singer, guitar) and Lorenzo
+                   (drum), 2008 and 2006, both multi-instrumentalists and born in a musical family. they grew up surrounded by
+                   music and started traveling around italy and europe as street performers from a very young age, playing at
+                   international festivals with their parents since they were just 7 and 9.
+              </p>
+              <p class="text-pretty mt-1">
+                   In 2023, the project completed when Paolo (bass), 2009, a childhood friend, multi-instrumentalist who also
+                   come from an artistic family, joined the band.
+              </p>
+              <p class="text-pretty mt-1">
+                   By the following year, The Kollege started playing live as a trio, bringing an original set full of influences:
+                   rock at the core, mixed with funk, blues, hip-hop, and reggae vibes. but it’s not just about the music. their
+                   lyrics always carry a message: Positivity, Sensibility, Hope. the boys are full of fire, ready to rebel, hungry
+                   with that belief that music can still change things.
+              </p>
+              <p class="text-pretty mt-1">
+                   In may 2025 they dropped their first album, SENSIBILITY, all written, arranged and played by themselves.
+              </p>
+         </div>
+        <Image height={KollegeRow.height / 10} src={KollegeRow} alt="The Kollege di nuovo" class="mr-2 max-[750px]:hidden"/>
+    </div>
+</div>
