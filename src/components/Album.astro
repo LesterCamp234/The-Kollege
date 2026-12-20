@@ -1,3 +1,48 @@
 ---
-
 ---
+<div class="pt-5 mb-16">
+    <div class="w-screen flex justify-center items-center">
+        <h1 class="font-bold text-2xl mb-3 text-balance text-center">Ascolta le nostre ultime canzoni</h1>
+    </div>
+    <div class="w-screen flex justify-evenly max-md:flex-col md:flex-row">
+        <div class="mb-5 max-md: ml-4 mr-4">
+            <iframe id="spotify" title="spotify" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3crqfAeIyaaOUCs7tH26q7?utm_source=generator&theme=0&si=0746e972aff544f6" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" />
+        </div>
+        <div id="list" class="flex justify-center flex-col gap-4 max-md:items-center md:items-start">
+        </div>
+    </div>
+</div>
+
+<script>
+    const songs = {
+        names: ["Bellissimo", "Sotto il peso del cielo", "Certe spese"],
+        links: ["https://open.spotify.com/embed/track/3crqfAeIyaaOUCs7tH26q7?utm_source=generator&theme=0&si=0746e972aff544f6",
+            "https://open.spotify.com/embed/track/3fprYeLO5eDhs1V2cPmcTI?utm_source=generator&theme=0&si=f925b16fa7774666",
+            "https://open.spotify.com/embed/track/5E7L9FqWZveQpBPnzVBtCM?utm_source=generator&theme=0&si=d8e2a20d60e947eb"]
+    }
+
+    const list = document.getElementById('list')!;
+    let j = 0;
+
+    for (let i = 0; i < songs.names.length; i++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.innerText = songs.names[i];
+        btn.setAttribute("class", "underline underline-offset-8 max-sm:text-lg max-md:text-xl text-2xl")
+        btn.addEventListener('click', (e) => {
+            e.preventDefault()
+            const frame = document.getElementById("spotify");
+            frame?.setAttribute("src", songs.links[i]);
+        });
+        list.appendChild(btn);
+        j += 2;
+    }
+</script>
+
+<style>
+    @media screen and (max-width: 750px) {
+        #spotify {
+            height: 152px !important;
+        }
+    }
+</style>

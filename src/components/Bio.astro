@@ -1,6 +1,7 @@
 ---
 import Image from "astro/components/Image.astro";
 import KollegeRow from "../assets/bandRow.jpg";
+// todo make the text better, maybe try to find a way to distribute the text way more vertically
 ---
 
 <div class="w-screen">
@@ -9,7 +10,7 @@ import KollegeRow from "../assets/bandRow.jpg";
     </div>
 
     <div class="flex-row w-screen justify-around items-center flex">
-         <div class="ml-3">
+         <div class="ml-4 max-md:mr-4 md:max-w-[40%]">
               <h2 class="text-xl font-semibold">OUR RICHNESS IS LIFE ★</h2>
               <p class="text-pretty mt-1">
                    The Kollege started in 2022 from an idea by two brothers, Alessandro (lead singer, guitar) and Lorenzo
@@ -31,6 +32,14 @@ import KollegeRow from "../assets/bandRow.jpg";
                    In may 2025 they dropped their first album, SENSIBILITY, all written, arranged and played by themselves.
               </p>
          </div>
-        <Image height={KollegeRow.height / 10} src={KollegeRow} alt="The Kollege di nuovo" class="mr-2 max-[750px]:hidden"/>
+        <Image height={KollegeRow.height / 10} src={KollegeRow} alt="The Kollege di nuovo" class="mr-4 max-[650px]:hidden max-[1000px]:max-w-[40%]"/>
     </div>
 </div>
+
+<style>
+    @media screen and (min-width: 1000px) and (max-width: 1280px)  {
+        img {
+            max-width: 50%;
+        }
+    }
+</style>
