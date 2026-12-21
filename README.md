@@ -1,4 +1,9 @@
-# Astro Starter Kit: Basics
+# Istruzioni per buildare il sito de The Kollege
+
+Prequisiti:
+- [npm](https://nodejs.org/en/download)
+
+Bisogna installare tutte le dipendenze del sito, facendo `npm i`. Dopo di che 
 
 ```sh
 npm create astro@latest -- --template basics
