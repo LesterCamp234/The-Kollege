@@ -12,5 +12,7 @@ export default defineConfig({
     provider: fontProviders.fontsource(),
     name: "Space Grotesk",
     cssVariable: "--font-space-grotesk",
-  }]
+  }],
+  site: "lestercamp234.github.io",
+  base: "/The-Kollege"
 });
