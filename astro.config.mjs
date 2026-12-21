@@ -13,6 +13,6 @@ export default defineConfig({
     name: "Space Grotesk",
     cssVariable: "--font-space-grotesk",
   }],
-  site: "lestercamp234.github.io",
+  site: "https://lestercamp234.github.io",
   base: "/The-Kollege"
 });
