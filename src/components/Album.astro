@@ -1,6 +1,6 @@
 ---
 ---
-<div class="pt-5 mb-16">
+<div id="second-part" class="pt-5 mb-8">
     <div class="w-screen flex justify-center items-center">
         <h1 class="font-bold text-2xl mb-3 text-balance text-center">Ascolta le nostre ultime canzoni</h1>
     </div>
@@ -22,7 +22,6 @@
     }
 
     const list = document.getElementById('list')!;
-    let j = 0;
 
     for (let i = 0; i < songs.names.length; i++) {
         const btn = document.createElement('button');
@@ -35,7 +34,6 @@
             frame?.setAttribute("src", songs.links[i]);
         });
         list.appendChild(btn);
-        j += 2;
     }
 </script>
 
