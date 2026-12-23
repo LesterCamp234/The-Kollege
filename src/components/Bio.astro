@@ -1,21 +1,20 @@
 ---
 import Image from "astro/components/Image.astro";
 import KollegeRow from "../assets/bandRow.jpg";
-// todo make the text better, maybe try to find a way to distribute the text way more vertically
 ---
 
 <div class="w-screen">
     <div class="flex justify-center items-center mb-8">
-        <h1 class="font-bold text-2xl">Noi siamo the Kollege</h1>
+        <h1 class="font-bold text-2xl underline underline-offset-8 decoration-2 decoration-[#f6679d]">We are the Kollege</h1>
     </div>
 
     <div class="flex-row w-screen justify-around items-center flex">
-         <div class="ml-4 max-md:mr-4 md:max-w-[40%]">
+         <div class="ml-4 max-md:mr-4 md:max-w-[40%] secondary-shadows border-2 p-2 border-[#ffc5db]">
               <h2 class="text-xl md:text-2xl font-semibold">OUR RICHNESS IS LIFE ★</h2>
               <p class="text-pretty md:text-lg mt-1">
                    The Kollege started in 2022 from an idea by two brothers, Alessandro (lead singer, guitar) and Lorenzo
                    (drum), 2008 and 2006, both multi-instrumentalists and born in a musical family. they grew up surrounded by
-                   music and started traveling around italy and europe as street performers from a very young age, playing at
+                   music and started traveling around Italy and Europe as street performers from a very young age, playing at
                    international festivals with their parents since they were just 7 and 9.
               </p>
               <p class="text-pretty md:text-lg mt-1">
@@ -32,14 +31,21 @@ import KollegeRow from "../assets/bandRow.jpg";
                    In may 2025 they dropped their first album, SENSIBILITY, all written, arranged and played by themselves.
               </p>
          </div>
-        <Image height={KollegeRow.height / 10} src={KollegeRow} alt="The Kollege di nuovo" class="mr-4 max-[650px]:hidden max-[1000px]:max-w-[40%]"/>
+        <div class="flex flex-col justify-center items-center gap-2 max-h-1/5 max-md:hidden max-[1000px]:max-w-[50%] mr-4">
+            <Image  height={KollegeRow.height / 10} src={KollegeRow} alt="The Kollege once again" class="border-2 p-2 border-gray-800"/>
+            <p class="text-sm font-extralight italic">The band members in order from closest to further: Paolo, Lorenzo and Alessandro</p>
+        </div>
     </div>
 </div>
 
 <style>
-    @media screen and (min-width: 1000px) and (max-width: 1280px)  {
-        img {
-            max-width: 50%;
-        }
+    img {
+        box-shadow: 4px 4px black;
     }
+    .secondary-shadows {
+        box-shadow: 4px 4px black;
+        border-style: var(--tw-border-style);
+        border-width: 2px;
+        padding: calc(var(--spacing) * 2);
+        border-color: var(--color-gray-800);
 </style>

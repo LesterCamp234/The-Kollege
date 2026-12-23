@@ -3,3 +3,7 @@
 @theme inline {
     --font-sans: var(--font-space-grotesk);
 }
+
+.shadows {
+    box-shadow: 4px 4px #f6679d;
+}

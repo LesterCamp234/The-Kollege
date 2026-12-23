@@ -1,12 +1,12 @@
 ---
 ---
 <div id="second-part" class="pt-5 mb-8">
-    <div class="w-screen flex justify-center items-center">
-        <h1 class="font-bold text-2xl mb-3 text-balance text-center">Ascolta le nostre ultime canzoni</h1>
+    <div class="w-screen flex justify-center items-center mb-2">
+        <h1 class="font-bold text-2xl mb-3 text-balance text-center underline underline-offset-8 decoration-2 decoration-[#f6679d]">Listen to our latest songs</h1>
     </div>
     <div class="w-screen flex justify-evenly max-md:flex-col md:flex-row">
-        <div class="mb-5 max-md: ml-4 mr-4">
-            <iframe id="spotify" title="spotify" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3crqfAeIyaaOUCs7tH26q7?utm_source=generator&theme=0&si=0746e972aff544f6" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" />
+        <div class="mb-5 max-md:ml-4 mr-4">
+            <iframe id="spotify" class="shadows bg-black" title="spotify" data-testid="embed-iframe" src="https://open.spotify.com/embed/track/3crqfAeIyaaOUCs7tH26q7?utm_source=generator&theme=0&si=0746e972aff544f6" width="100%" height="352" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" />
         </div>
         <div id="list" class="flex justify-center flex-col gap-4 max-md:items-center md:items-start">
         </div>
@@ -27,7 +27,7 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.innerText = songs.names[i];
-        btn.setAttribute("class", "underline underline-offset-8 max-sm:text-lg max-md:text-xl text-2xl")
+        btn.setAttribute("class", "border-[#ffc5db] bg-black text-[#fff2f7] font-extrabold border-2 shadows p-1 max-sm:text-lg max-md:text-xl text-2xl")
         btn.addEventListener('click', (e) => {
             e.preventDefault()
             const frame = document.getElementById("spotify");
