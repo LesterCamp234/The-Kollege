@@ -7,7 +7,7 @@ import Contacts from "./Contacts.astro";
 <div>
     <main class="h-screen w-screen background bg-cover bg-no-repeat bg-fixed bg-center">
         <div class="w-full flex justify-end">
-            <div class="grid border-[#ffc5db] bg-[#fff2f7] border-2 shadows p-1 m-3 grid-cols-2 gap-2">
+            <div class="grid border-secondary bg-primary border-2 shadows p-1 m-3 grid-cols-2 gap-2">
                 <a aria-label="spotify" href="https://open.spotify.com/intl-it/artist/5DkIyputvGjpmiuMbtMats?si=kyFowrWfS6-E76z7BTVrBg">
                     <svg aria-labelledby="svgTitle svgDesc" role="img" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" class="icons fill-current"
                          viewBox="0 0 24 24">
@@ -70,15 +70,15 @@ import Contacts from "./Contacts.astro";
                 </a>
             </div>
         </div>
-        <div class="flex flex-col items-center justify-end h-[75%]">
-            <div class="border-[#ffc5db] bg-[#fff2f7] border-2 shadows p-1 text-xl font-bold">
+        <div class="flex flex-col items-center justify-end max-md:h-[65%] md:h-[75%]">
+            <div class="border-secondary bg-primary border-2 shadows p-1 text-xl font-bold">
                 <a aria-label="link to second part of the website" href="#second-part">
                     <p>Scroll down to see more details</p>
                 </a>
             </div>
         </div>
     </main>
-    <div class="bg-[#fff2f7]">
+    <div class="bg-primary">
         <Album/>
         <Bio/>
         <Contacts/>
@@ -97,6 +97,5 @@ import Contacts from "./Contacts.astro";
         .background {
             background-image: url("../assets/Background-small.jpg");
         }
-
     }
 </style>

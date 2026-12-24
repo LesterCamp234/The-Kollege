@@ -4,6 +4,12 @@
     --font-sans: var(--font-space-grotesk);
 }
 
+@theme {
+    --color-primary: #fff2f7;
+    --color-secondary: #ffc5db;
+    --color-tertiary: #f6679d;
+}
+
 .shadows {
-    box-shadow: 4px 4px #f6679d;
+    box-shadow: 4px 4px var(--color-tertiary);
 }

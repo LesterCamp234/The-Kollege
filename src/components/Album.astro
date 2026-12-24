@@ -2,7 +2,7 @@
 ---
 <div id="second-part" class="pt-5 mb-8">
     <div class="w-screen flex justify-center items-center mb-2">
-        <h1 class="font-bold text-2xl mb-3 text-balance text-center underline underline-offset-8 decoration-2 decoration-[#f6679d]">Listen to our latest songs</h1>
+        <h1 class="font-bold text-2xl mb-3 text-balance text-center underline underline-offset-8 decoration-2 decoration-tertiary">Listen to our latest songs</h1>
     </div>
     <div class="w-screen flex justify-evenly max-md:flex-col md:flex-row">
         <div class="mb-5 max-md:ml-4 mr-4">
@@ -27,7 +27,7 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.innerText = songs.names[i];
-        btn.setAttribute("class", "border-[#ffc5db] bg-black text-[#fff2f7] font-extrabold border-2 shadows p-1 max-sm:text-lg max-md:text-xl text-2xl")
+        btn.setAttribute("class", "border-secondary bg-black text-primary font-extrabold border-2 shadows p-1 max-sm:text-lg max-md:text-xl text-2xl")
         btn.addEventListener('click', (e) => {
             e.preventDefault()
             const frame = document.getElementById("spotify");
